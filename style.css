@@ -332,3 +332,43 @@ footer p {
     padding: 20px;
   }
 }
+/* Sección Circulares */
+
+.circulares-lista {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.circular-link {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 15px 20px;
+  background-color: #f5f8fc;
+  border: 1px solid #dce5ef;
+  border-radius: 8px;
+  text-decoration: none;
+  color: #174a75;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.circular-link:hover {
+  background-color: #e5f0fa;
+  border-color: #174a75;
+}
+
+.circular-link span {
+  font-size: 0.85rem;
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+@media (max-width: 480px) {
+  .circular-link {
+    flex-wrap: wrap;
+  }
+}
